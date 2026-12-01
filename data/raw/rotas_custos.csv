@@ -1,0 +1,12 @@
+id_rota;cidade_origem;cidade_destino;distancia_km;custo_operacional_estimado;transportadora
+R01;  sao paulo - sp ;Rio de Janeiro - RJ;435;1150.0;TransSudeste
+R02;São Paulo - SP;Belo Horizonte - MG;586;1480.0;TransSudeste
+R03;São Paulo - SP;CURITIBA-PR;408;1050.0;SulExpress
+R04;Curitiba - PR;Porto Alegre - RS;711;1890.0;SulExpress
+R05;Campinas - SP;Ribeirão Preto - SP;233;620.0;RápidoPaulista
+R06;Rio de Janeiro - RJ;Vitória - ES;521;1390.0;litorallog 
+R07;Belo Horizonte - MG;Uberlândia - MG;543;1420.0;TransSudeste
+R08;Joinville - SC;Florianópolis - SC;180;490.0;SulExpress
+R09;São Paulo - SP;Porto Alegre - RS;1120;2950.0;VelozCargas
+R10;Campinas - SP;Curitiba - PR;480;1250.0;VelozCargas
+R04;Curitiba - PR;Porto Alegre - RS;711;1890.0;SulExpress
